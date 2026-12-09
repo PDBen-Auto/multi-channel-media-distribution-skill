@@ -1,5 +1,20 @@
 # Distribuição coordenada de conteúdos
 
+<!-- product-guide:20261209:start -->
+
+## Quando escolher este fluxo
+
+### `multi-channel-media-distribution`
+
+Para editores de campanhas: converte um briefing aprovado em rascunhos por canal, filas de revisão e estados de publicação verificáveis.
+
+**Resultado e limites do caso.** Histórico sem dados sensíveis de acessório outdoor: rascunhos de cerca de 18 s e adaptações. Só três canais tinham conta verificada historicamente; não comprova sete publicações. Ações exigem autorização.
+
+[Entrada oficial do Skill](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [Caso em inglês](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [Caso em chinês](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Use o idioma explicitamente solicitado; caso contrário, siga o idioma do pedido. Preserve comandos, identificadores, chaves JSON, valores enumerados, unidades e citações originais. Distinga traduções e originais. Não deduza país, moeda ou jurisdição pelo idioma. Leia as referências detalhadas relevantes e mantenha todas as verificações e autorizações existentes.

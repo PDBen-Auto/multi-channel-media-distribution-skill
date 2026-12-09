@@ -1,5 +1,20 @@
 # 다채널 미디어 배포
 
+<!-- product-guide:20261209:start -->
+
+## 워크플로 선택 기준
+
+### `multi-channel-media-distribution`
+
+캠페인 편집자를 위해 동일 문구 복사에 승인된 브리프 기반 채널별 초안, 검토 대기열, 실제 게시 상태를 더합니다.
+
+**사례 결과와 제한.** 비식별 아웃도어 액세서리 과거 사례: 약 18초 후보 소재와 채널별 편집. 과거 계정 확인은 3개 채널뿐이며 7개 전체 게시 증거가 아닙니다. 계정 작업은 플랫폼 권한이 필요합니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [영어 사례](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [중국어 사례](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 사용자가 명시한 출력 언어를 따르고, 지정이 없으면 요청 언어를 따릅니다. 명령, 스킬 ID, JSON 키, 열거값, 단위와 원문 인용은 유지합니다. 번역과 원문을 구분하고 언어로 국가, 통화, 관할을 추정하지 않습니다. 전체 명세의 관련 자료를 읽고 기존 검증과 권한 조건을 적용합니다.

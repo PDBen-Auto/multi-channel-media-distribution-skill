@@ -1,5 +1,20 @@
 # Koordinierte Medienverteilung
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `multi-channel-media-distribution`
+
+Für Kampagnenredaktionen: Freigegebene Briefings führen zu kanalspezifischen Entwürfen, Prüfwarteschlangen und belegten Veröffentlichungsständen.
+
+**Fallergebnis und Grenzen.** Bereinigter Outdoor-Zubehör-Verlauf: etwa 18-Sekunden-Entwürfe und Kanalanpassungen. Historisch wurden nur drei Konten geprüft; kein Nachweis für Veröffentlichung auf allen sieben. Kontoaktionen benötigen Plattformberechtigung.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Die ausdrücklich gewünschte Ausgabesprache verwenden, sonst der Sprache der Anfrage folgen. Befehle, Skill-IDs, JSON-Schlüssel, Enumerationswerte, Einheiten und Originalzitate unverändert lassen. Übersetzungen kennzeichnen. Land, Währung und Rechtsordnung nicht aus der Sprache ableiten. Relevante Detailreferenzen lesen und sämtliche bestehenden Prüfungen und Berechtigungsgrenzen einhalten.

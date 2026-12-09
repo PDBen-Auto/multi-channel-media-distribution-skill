@@ -1,4 +1,19 @@
 <!-- skill-i18n:start -->
+
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `multi-channel-media-distribution`
+
+For campaign editors: turn an approved brief into channel-specific drafts, review queues and honest publication states, beyond pasting identical copy everywhere.
+
+**Worked result and limits.** Redacted outdoor-accessory history: approximately 18-second draft assets and channel adaptations; only three channels had historical account verification, not proof of publication to all seven. Account actions remain subject to platform authorization.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [English case](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [Chinese case](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ### Complete specification

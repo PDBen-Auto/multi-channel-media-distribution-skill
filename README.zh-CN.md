@@ -1,5 +1,20 @@
 # 多渠道媒体协同分发
 
+<!-- product-guide:20261209:start -->
+
+## 如何选择此工作流
+
+### `multi-channel-media-distribution`
+
+面向活动编辑：比各平台复制同文多按已确认简报形成分渠道候选、审核队列及真实发布状态。
+
+**案例结果及限制.** 脱敏户外配件历史案例：约 18 秒候选素材与分渠道改编；仅三渠道有历史账号核验，不证明七渠道全部发布。账号动作仍受平台授权约束。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [英文案例](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [中文案例](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 按用户明确指定的语言输出，否则跟随请求语言。保留命令、技能 ID、JSON 键、枚举值、单位和来源原文；翻译与原文分开，不通过语言推定国家、币种或司法辖区。先读取完整规范中与任务相关的详细引用，执行原有校验和授权要求。

@@ -1,5 +1,20 @@
 # Distribución coordinada de medios
 
+<!-- product-guide:20261209:start -->
+
+## Cuándo elegir este flujo
+
+### `multi-channel-media-distribution`
+
+Para editores de campañas: convierte un brief aprobado en borradores por canal, colas de revisión y estados de publicación verificables.
+
+**Resultado y límites del caso.** Historial depurado de accesorio outdoor: borradores de unos 18 s y adaptación por canal. Solo tres canales tenían verificación histórica de cuenta; no prueba siete publicaciones. Acciones sujetas a autorización.
+
+[Entrada oficial del Skill](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [Caso en chino](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Usa el idioma solicitado expresamente; si no se indica, sigue el de la petición. Conserva comandos, identificadores, claves JSON, valores enumerados, unidades y citas originales. Separa traducciones y originales. No deduzcas país, moneda ni jurisdicción por el idioma. Lee las referencias detalladas pertinentes y conserva todos los controles y permisos existentes.

@@ -1,5 +1,20 @@
 # 複数チャネルのメディア展開
 
+<!-- product-guide:20261209:start -->
+
+## このワークフローを選ぶ理由
+
+### `multi-channel-media-distribution`
+
+キャンペーン編集者向け。同文の転載に加え、承認済み要件からチャネル別原稿、審査待ち、実際の公開状態を管理します。
+
+**事例の結果と制約.** 匿名化したアウトドア用品の過去例：約18秒の候補素材とチャネル別編集。過去のアカウント確認は3チャネルのみで、7チャネル公開の証明ではありません。操作には各平台の許可が必要です。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [英語の事例](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [中国語の事例](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ユーザーが明示した言語で出力し、指定がなければ依頼文の言語に従います。コマンド、スキル ID、JSON キー、列挙値、単位、引用原文は保持します。翻訳と原文を分け、言語から国・通貨・法域を推定しません。詳細仕様の該当資料を読み、既存の検証と権限確認を適用します。

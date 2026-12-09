@@ -1,5 +1,20 @@
 # Diffusion média coordonnée
 
+<!-- product-guide:20261209:start -->
+
+## Choisir ce workflow
+
+### `multi-channel-media-distribution`
+
+Pour les éditeurs de campagne : transformer un brief approuvé en brouillons par canal, files de validation et états de publication vérifiables.
+
+**Résultat du cas et limites.** Historique expurgé d’accessoire outdoor : brouillons d’environ 18 s et adaptations. Trois canaux seulement avaient un compte vérifié historiquement ; pas sept publications prouvées. Actions soumises aux autorisations.
+
+[Entrée officielle du Skill](https://github.com/PDBen-Auto/multi-channel-media-distribution-skill/blob/main/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/en.html) · [Cas en chinois](https://pdben-auto.github.io/skillhub-cases/multi-channel-media-distribution/zh-CN.html)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Utiliser la langue explicitement demandée, sinon celle de la demande. Conserver les commandes, identifiants de Skill, clés JSON, valeurs d’énumération, unités et citations originales. Distinguer traduction et original. Ne déduire ni pays, ni devise, ni juridiction de la langue. Lire les références détaillées utiles et maintenir tous les contrôles et autorisations existants.
